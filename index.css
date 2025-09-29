@@ -1,0 +1,6 @@
+header{
+    display: flex;
+    justify-content: space-between;
+}
+/* with examples, differentiate between
+inline elements, block elements and inline 
